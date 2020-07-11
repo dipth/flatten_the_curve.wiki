@@ -9,3 +9,7 @@
 **Player Animations**
 * Water spray - "Shooting" animation
 * Toilet paper throw
+
+***
+
+* Instructions page - shows how the game is played, use ingame art
