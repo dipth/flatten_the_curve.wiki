@@ -1,4 +1,4 @@
-**Welcome to the flatten_the_curve To-Do list!**
+**Welcome to the flatten_the_curve Code To-Do**
 
 Player:
 * Interact - pickup stuff...
