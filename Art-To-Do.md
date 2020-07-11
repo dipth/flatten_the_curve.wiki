@@ -1,8 +1,8 @@
 **Welcome to the flatten_the_curve Art To-Do**
 
 **NPC Animations**
-* Dance
-* Protest - Hold sign up, perhaps with FTBA [Logo](https://cdn.slashgear.com/wp-content/uploads/2020/06/congwagew.jpg)
+* Dance - (Green/Red) 
+* Protest - (Brown) Hold sign up, perhaps with FTBA [Logo](https://cdn.slashgear.com/wp-content/uploads/2020/06/congwagew.jpg)
 
 ***
 
